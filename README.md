@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This project has been reimplemented as <https://gitlab.com/needbee/riverbed_elixir>, and this repo has been archived.
+
 # Riverbed Web
 
 Web client for Riverbed, an app for creating interactive CRUD apps with no programming.
